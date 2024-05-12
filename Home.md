@@ -1,3 +1,8 @@
+# [Comics](https://youtube.com/shorts/3Gme86kU7xs?si=cfITJ2TqToUuzEo8)
+
+***
+***
+
 # On deploying the `apk` on the emulator, you shall get the below:
 
 ![](https://github.com/muhamed-hassan/Mobile-frontend-example-1/blob/master/kb/1.%20On%20running%20the%20AVD.png)
